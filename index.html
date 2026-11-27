@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yogeshwaran — Atmospheric Physicist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <!-- Floating Glass Pill Navbar -->
+    <header class="floating-nav-wrap">
+        <nav class="floating-nav" aria-label="Primary Navigation">
+            <a href="#hero" class="nav-emblem" title="Yogeshwaran">
+                <svg viewBox="0 0 36 36" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.3">
+                    <circle cx="18" cy="18" r="14" stroke-opacity="0.4"/>
+                    <ellipse cx="18" cy="18" rx="14" ry="5.5" transform="rotate(-30 18 18)"/>
+                    <ellipse cx="18" cy="18" rx="14" ry="5.5" transform="rotate(30 18 18)"/>
+                    <ellipse cx="18" cy="18" rx="14" ry="5.5" transform="rotate(90 18 18)"/>
+                </svg>
+            </a>
+            <ul class="nav-links" id="nav-links"></ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. HERO: Split Left Intro + Right Portrait over 3D Particle Mesh -->
+        <section id="hero" class="hero-section">
+            <canvas id="hero-mesh-canvas"></canvas>
+
+            <div class="hero-split-container">
+                <!-- Left Column: Intro, Name, Role & Social Icons -->
+                <div class="hero-left">
+                    <span class="hero-greeting">Hi, I am</span>
+                    <h1 class="hero-wordmark">Yogeshwaran</h1>
+                    <p class="hero-sub">Atmospheric Physicist</p>
+
+                    <div class="hero-socials">
+                        <a href="mailto:myselfyogeshwaran@gmail.com" class="social-tile" title="Email">
+                            <i class="fa-solid fa-at"></i>
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noreferrer" class="social-tile" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" class="social-tile" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Portrait Photo -->
+                <div class="hero-right">
+                    <div class="portrait-frame">
+                        <img src="assets/profile.png" alt="Yogeshwaran — Atmospheric Physicist">
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-footer-bar">
+                <div class="hero-caption">
+                    <span>Sathyabama Research Park • Chennai</span>
+                    <small>M.Sc. Physics • Technical Assistant</small>
+                </div>
+        </section>
+
+        <!-- 2. CONVERGING RINGS + FLOWING RIBBON WAVES + KINETIC STATEMENT -->
+        <section class="statement-section">
+            <canvas id="ribbon-canvas-1"></canvas>
+
+            <!-- Scroll-Converging Geometric Orbit -->
+            <div class="orbit-cluster" id="orbit-cluster" aria-hidden="true">
+                <span class="orbit-ring r1"></span>
+                <span class="orbit-ring r2"></span>
+                <span class="orbit-ring r3"></span>
+                <span class="orbit-ring r4"></span>
+                <span class="orbit-ring r5"></span>
+                <span class="orbit-ring r6"></span>
+            </div>
+
+            <div class="kinetic-copy reveal-up">
+                <div class="kinetic-line">
+                    <span>Decoding the</span>
+                    <span class="inline-chip"><i class="fa-solid fa-cloud-rain"></i></span>
+                    <span>Atmosphere</span>
+                </div>
+                <div class="kinetic-line">
+                    <em class="serif-word">Engineer</em>
+                    <span class="inline-chip"><i class="fa-solid fa-microchip"></i></span>
+                    <em class="serif-word">Physicsist</em>
+                </div>
+            </div>
+
+            <div class="editorial-row reveal-up">
+                <p class="editorial-para">
+                    Just a physicist working in atmospheric observations, remote sensing, and scientific instrumentation at Sathyabama Research Park. From surface weather stations and precipitation monitors to embedded sensor prototypes, I focus on turning raw physical measurements into structured insight. Complex atmospheric processes reward patience and precision, and I enjoy building tools that keep pace with them.
+                <div class="telemetry-pill-cta" data-section="journey">
+                    <span class="inline-chip wide"><i class="fa-solid fa-code"></i></span>
+                    <span> CODE </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PINNED GIANT TYPOGRAPHY + STAGGERED FLOATING PARALLAX CARDS -->
+        <section id="parallax-showcase" class="parallax-showcase">
+            <div class="pinned-backdrop">
+                <h2>Explore My <em class="serif-word">Research</em></h2>
+            </div>
+
+            <div class="floating-cards-layer" id="floating-cards-layer">
+                <!-- Card 1: Publications -->
+                <article class="p-card card-pos-1" data-speed="0.14" data-section="publications">
+                    <div class="p-card-metric">
+                        <svg viewBox="0 0 44 44">
+                            <circle class="ring-track" cx="22" cy="22" r="18"/>
+                            <circle class="ring-progress" cx="22" cy="22" r="18" style="stroke-dashoffset: 22;"/>
+                        </svg>
+                        <span>28 Yrs</span>
+                    </div>
+                    <h3>Seasonal Rainfall Trends</h3>
+                    <p>GPM IMERG 1998–2025 spatio-temporal climatology across the KTCC coastal region.</p>
+                    <span class="p-card-tag">Publications &rarr;</span>
+                </article>
+
+                <!-- Floating Glowing App Badge -->
+                <div class="p-badge card-pos-badge" data-speed="-0.12" data-section="about">
+                    <i class="fa-solid fa-atom"></i>
+                    <span>CRSG</span>
+                </div>
+
+                <!-- Card 2: Patents -->
+                <article class="p-card card-pos-2" data-speed="0.22" data-section="patents">
+                    <div class="p-card-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Open-Architecture Datalogger</h3>
+                    <p>Raspberry Pi &amp; ESP32 meteorological acquisition system replacing vendor-locked software.</p>
+                    <span class="p-card-tag">Patents &rarr;</span>
+                </article>
+
+                <!-- Card 3: Achievements -->
+                <article class="p-card card-pos-3" data-speed="0.18" data-section="achievements">
+                    <div class="p-card-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>GATE &amp; BARC Physics</h3>
+                    <p>National-level physics competency paired with automated multi-instrument reporting pipelines.</p>
+                    <span class="p-card-tag">Achievements &rarr;</span>
+                </article>
+
+                <!-- Card 4: Giving Back -->
+                <article class="p-card card-pos-4" data-speed="0.26" data-section="givingBack">
+                    <div class="p-card-icon"><i class="fa-solid fa-hands-holding-circle"></i></div>
+                    <h3>Mentorship &amp; Open Science</h3>
+                    <p>Guiding research scholars and students in Python data workflows, GIS, and sensor hardware.</p>
+                    <span class="p-card-tag">Giving Back &rarr;</span>
+                </article>
+
+                <!-- Card 5: Journey Pill -->
+                <article class="p-card compact card-pos-5" data-speed="0.15" data-section="journey">
+                    <div class="p-pill-row">
+                        <span class="pill-percent">10,135</span>
+                        <span class="pill-chip"><i class="fa-solid fa-database"></i> .NC4 Files</span>
+                    </div>
+                    <small>IGCAR Kalpakkam &rarr; CRSG Chennai</small>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. 3-COLUMN HAIRLINE CAPABILITY GRID -->
+        <section class="capabilities-section reveal-up">
+            <div class="cap-col" data-section="publications">
+                <div class="cap-visual radar-visual">
+                    <div class="concentric c1"></div>
+                    <div class="concentric c2"></div>
+                    <div class="concentric c3"></div>
+                    <span class="radar-tag">LPM • DSD Spectra</span>
+                </div>
+                <h3>Hydrometeor Microphysics</h3>
+                <p>Drop size distribution and 5-minute equivalent rainfall volume profiling.</p>
+            </div>
+
+            <div class="cap-col center-col" data-section="patents">
+                <h3>Instrumentation Stack</h3>
+                <p>Synchronizing ground sensors with automated Python telemetry.</p>
+                <div class="stack-orbit-box">
+                    <button class="btn-glass small">Inspect Hardware</button>
+                </div>
+            </div>
+
+            <div class="cap-col split-col">
+                <div class="cap-sub" data-section="achievements">
+                    <div class="wave-mini">
+                        <svg viewBox="0 0 180 50" fill="none">
+                            <path d="M0 38 Q 30 35, 55 24 T 110 18 T 180 8" stroke="#a5b4fc" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h4>Python Automation</h4>
+                    <p>Smart .dat merging &amp; daily weather dashboards.</p>
+                </div>
+
+                <div class="cap-sub" data-section="journey">
+                    <div class="mini-kpi">
+                        <strong>09</strong>
+                        <span>Atmospheric sensors managed daily at Mission Mausam Lab</span>
+                    </div>
+                    <h4>Observatory Operations</h4>
+                    <p>AWS, Ceilometer, SODAR, MRR &amp; Lightning Detection.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ROYAL INDIGO GRADIENT FEATURE BANNERS -->
+        <section class="showcase-banners">
+            <div class="indigo-banner reveal-up" data-section="publications">
+                <div class="banner-copy">
+                    <span>For Atmospheric Research</span>
+                    <h2>Decode Monsoon<br>Dynamics</h2>
+                    <p>High-resolution rainfall trend evaluation and ground-radar validation over the Chennai-Kalpakkam coastal corridor.</p>
+                    <button class="btn-solid-white">View Publications</button>
+                </div>
+                <div class="banner-ui-card">
+                    <div class="ui-header">
+                        <span>KTCC Seasonal Analysis</span>
+                        <span class="ui-pill">1998–2025</span>
+                    </div>
+                    <div class="ui-big-stat">4 Regimes <span>NEM • SWM • Pre • Win</span></div>
+                    <div class="ui-bars">
+                        <div style="height: 45%"></div>
+                        <div style="height: 62%"></div>
+                        <div style="height: 85%"></div>
+                        <div style="height: 100%" class="active"></div>
+                        <div style="height: 74%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="indigo-banner alt reveal-up" data-section="patents">
+                <div class="banner-copy">
+                    <span>For Environmental Sensing</span>
+                    <h2>Autonomous Sensor<br>Architectures</h2>
+                    <p>Low-cost, solar-ready datalogging platforms built on Raspberry Pi and microcontrollers for continuous coastal monitoring.</p>
+                    <button class="btn-outline-white">Explore Patents</button>
+                </div>
+                <div class="banner-ui-card">
+                    <div class="ui-header">
+                        <span>Sensor Node Telemetry</span>
+                        <span class="ui-pill">CR300 / RPi</span>
+                    </div>
+                    <div class="ui-grid-metrics">
+                        <div><small>Temp / RH</small><strong>Active</strong></div>
+                        <div><small>Solar UV/PAR</small><strong>Active</strong></div>
+                        <div><small>Wind Vector</small><strong>Active</strong></div>
+                        <div><small>Barometric</small><strong>Active</strong></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. FULL-BLEED RIBBON WAVE WORDMARK INTERLUDE -->
+        <section class="wave-interlude">
+            <canvas id="ribbon-canvas-2"></canvas>
+            <div class="interlude-center">
+                <span>Atmospheric Physics &amp; Remote Sensing</span>
+                <h2>yogeshwaran</h2>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. EDGE-TO-EDGE GLOWING WORDMARK FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-left">
+                <span class="f-kicker">Direct Telemetry</span>
+                <a href="mailto:myselfyogeshwaran@gmail.com" class="f-mail">myselfyogeshwaran@gmail.com</a>
+                <div class="f-links">
+                    <a href="#hero" data-section="publications">Publications</a>
+                    <a href="#hero" data-section="patents">Patents</a>
+                    <a href="#hero" data-section="achievements">Achievements</a>
+                    <a href="#hero" data-section="journey">My Journey</a>
+                </div>
+            </div>
+
+            <div class="footer-right">
+                <strong>Collaborate or Connect</strong>
+                <p>Kalpakkam • Sathyabama Research Park, Chennai</p>
+                <button class="btn-solid-white" data-section="contact">Contact Info</button>
+            </div>
+        </div>
+
+        <div class="footer-social-strip">
+            <a href="mailto:thisisyogeshwaran@gmail.com">thisisyogeshwaran@gmail.com</a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+            <span>Tamil Nadu 603102</span>
+        </div>
+
+        <div class="giant-footer-brand">
+            <div class="footer-indigo-bloom"></div>
+            <div class="giant-letters">"A MAN WILL DIE, BUT NOT HIS IDEAS"</div>
+        </div>
+
+        <div class="footer-legal">
+            <span>© 2026 Yogeshwaran. All Rights Reserved.</span>
+            <span>Atmospheric Physics &amp; Instrumentation</span>
+        </div>
+    </footer>
+
+    <!-- Glassmorphism Detail Modal -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal-card">
+            <button id="modal-close" class="modal-close" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
